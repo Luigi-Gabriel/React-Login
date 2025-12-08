@@ -1,16 +1,3 @@
-# React + Vite
+Este é meu primeiro projeto utilizando React, no qual desenvolvi uma página de login simples. O objetivo foi aprender os conceitos fundamentais do React, uma biblioteca JavaScript usada para criar interfaces de usuário de forma rápida, organizada e dinâmica. Durante o desenvolvimento, explorei componentes, estados e a estrutura inicial de uma aplicação React enquanto construía essa interface de autenticação simples.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This is my first project built using React, where I created a simple login page. The goal was to learn the fundamental concepts of React, a JavaScript library used to build user interfaces in a fast, organized, and dynamic way. Throughout this project, I explored components, state management, and the basic structure of a React application while developing this simple authentication interface.
